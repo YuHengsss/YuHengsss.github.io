@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student at the [University of Sydney](https://www.sydney.edu.au/), supervised by [A/Prof. Chang Xu](https://changxu.xyz/). Before joining USYD, I spent one year at the [City University of Hong Kong](https://www.cityu.edu.hk/) as a Research Assistant under the supervision of [A/Prof. Minjing Dong](https://www.cs.cityu.edu.hk/~minjdong/). I received my Master's degree from [Tianjin University](http://www.tju.edu.cn/english/index.htm), where I was advised by [Prof. Xiaojie Guo](https://sites.google.com/view/xjguo), and my Bachelor's degree from [Central South University](https://en.csu.edu.cn/).
+I am a Ph.D. student at the [University of Sydney](https://www.sydney.edu.au/), supervised by [Prof. Chang Xu](https://changxu.xyz/). Before joining USYD, I spent one year at the [City University of Hong Kong](https://www.cityu.edu.hk/) as a Research Assistant under the supervision of [A/Prof. Minjing Dong](https://www.cs.cityu.edu.hk/~minjdong/). I received my Master's degree from [Tianjin University](http://www.tju.edu.cn/english/index.htm), where I was advised by [Prof. Xiaojie Guo](https://sites.google.com/view/xjguo), and my Bachelor's degree from [Central South University](https://en.csu.edu.cn/).
 
 My research focuses on **efficient and generalizable visual perception**, including Multimodal Large Language Models (MLLMs) with an emphasis on fine-grained perception and efficient vision-language-action models, State Space Models (e.g., Mamba) for vision, Vision Foundation Models for training-free open-vocabulary segmentation, and object detection in images and videos.
 
@@ -122,6 +122,18 @@ My research focuses on **efficient and generalizable visual perception**, includ
 
 <div class="pub-item" markdown="1">
 
+<div class="pub-title" markdown="span">[CaRe: Critical Parameter Rectification for Efficient Visual Modeling](https://doi.org/10.1007/978-3-032-37196-6_36)</div>
+
+<div class="pub-authors" markdown="span">Mingjia Li, Hongkun Xiong, **Yuheng Shi**, Hengxing Liu, Xiaojie Guo</div>
+
+<div class="pub-links" markdown="span">[![citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FYuHengsss%2FYuHengsss.github.io%2Fgoogle-scholar-stats%2Fcite_YOwf2qJgpHMC.json&label=Citations&style=social&logo=googlescholar)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sn2PeEkAAAAJ&citation_for_view=sn2PeEkAAAAJ:YOwf2qJgpHMC)</div>
+
+<div class="pub-venue" markdown="span">European Conference on Computer Vision (ECCV), 2026</div>
+
+</div>
+
+<div class="pub-item" markdown="1">
+
 <div class="pub-title" markdown="span">[Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2509.22093)</div>
 
 <div class="pub-authors" markdown="span">Xiaohuan Pei, Yuxing Chen, **Yuheng Shi**, Siyu Xu, Yunke Wang, Chang Xu</div>
@@ -158,6 +170,18 @@ My research focuses on **efficient and generalizable visual perception**, includ
 
 </div>
 
+<div class="pub-item" markdown="1">
+
+<div class="pub-title" markdown="span">[Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation](https://arxiv.org/abs/2611.01112)</div>
+
+<div class="pub-authors" markdown="span">Chengcheng Wang, **Yuheng Shi**, Siyu Xu, Yutong Wang, Jinjing Zhao, Chenghao Xia, Jinqi Liao, Jiankun Peng, Ligong Bi, Yuechuan Ma, Jiaqi Liu, Wenbo Wang, Zijian Wang, Yuemin Wu, Minjing Dong, Xiu Su, Tao Huang, Jianyuan Guo, Chengbin Du, Yunke Wang, Chang Xu</div>
+
+<div class="pub-links" markdown="span">[\[Code\]](https://github.com/lose4578/Auriga) [![stars](https://img.shields.io/github/stars/lose4578/Auriga?style=social)](https://github.com/lose4578/Auriga) [\[Project Page\]](https://auriga.stelledge.com/) [![citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FYuHengsss%2FYuHengsss.github.io%2Fgoogle-scholar-stats%2Fcite_4TOpqqG69KYC.json&label=Citations&style=social&logo=googlescholar)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sn2PeEkAAAAJ&citation_for_view=sn2PeEkAAAAJ:4TOpqqG69KYC)</div>
+
+<div class="pub-venue" markdown="span">arXiv:2611.01112, 2026</div>
+
+</div>
+
 # 🎖 Honors and Awards
 - *2025*, Faculty of Engineering Research Support Scholarship, University of Sydney.
 - *2023*, 2nd Place, ICCV 2023 VCL Challenge: Robust Raw Object Detection.
@@ -165,12 +189,12 @@ My research focuses on **efficient and generalizable visual perception**, includ
 - *2018 – 2020*, Second Class Scholarship, Central South University.
 
 # 📖 Educations
-- *2025.09 – Now*, Ph.D. in Computer Science, University of Sydney. Supervisor: A/Prof. Chang Xu.
+- *2025.09 – Now*, Ph.D. in Computer Science, University of Sydney. Supervisor: Prof. Chang Xu.
 - *2021.09 – 2024.06*, M.Sc. in Computer Science and Technology, Tianjin University. Supervisor: Prof. Xiaojie Guo.
 - *2017.09 – 2021.06*, B.Eng. in Intelligence Science and Technology, Central South University.
 
 # 💼 Work Experience
-- *2024 – 2025*, Research Assistant, City University of Hong Kong. Supervised by A/Prof. Minjing Dong and A/Prof. Chang Xu.
+- *2024 – 2025*, Research Assistant, City University of Hong Kong. Supervised by A/Prof. Minjing Dong and Prof. Chang Xu.
 - *2022 – 2023*, Research Intern, TuSimple. Supervised by Dr. Naiyan Wang and Zehao Huang.
 
 # 🛎 Academic Services

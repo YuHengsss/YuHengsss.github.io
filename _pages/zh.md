@@ -9,7 +9,7 @@ published: false
 
 <span class='anchor' id='about-me'></span>
 
-我是[悉尼大学](https://www.sydney.edu.au/)的博士生，导师是[徐畅 副教授](https://changxu.xyz/)。在加入悉尼大学之前，我曾在[香港城市大学](https://www.cityu.edu.hk/)担任研究助理一年，导师为[董明靖 副教授](https://www.cs.cityu.edu.hk/~minjdong/)。我在[天津大学](http://www.tju.edu.cn/english/index.htm)获得硕士学位，师从[郭晓杰 教授](https://sites.google.com/view/xjguo)，并在[中南大学](https://en.csu.edu.cn/)获得学士学位。
+我是[悉尼大学](https://www.sydney.edu.au/)的博士生，导师是[徐畅 教授](https://changxu.xyz/)。在加入悉尼大学之前，我曾在[香港城市大学](https://www.cityu.edu.hk/)担任研究助理一年，导师为[董明靖 副教授](https://www.cs.cityu.edu.hk/~minjdong/)。我在[天津大学](http://www.tju.edu.cn/english/index.htm)获得硕士学位，师从[郭晓杰 教授](https://sites.google.com/view/xjguo)，并在[中南大学](https://en.csu.edu.cn/)获得学士学位。
 
 我的研究方向为**高效且具备泛化能力的视觉感知**，包括多模态大语言模型（MLLM）的细粒度感知与高效视觉-语言-动作模型、面向视觉任务的状态空间模型（如 Mamba）、用于无训练开放词汇分割的视觉基础模型，以及图像与视频目标检测。
 
@@ -114,6 +114,18 @@ published: false
 
 <div class="pub-item" markdown="1">
 
+<div class="pub-title" markdown="span">[CaRe: Critical Parameter Rectification for Efficient Visual Modeling](https://doi.org/10.1007/978-3-032-37196-6_36)</div>
+
+<div class="pub-authors" markdown="span">Mingjia Li, Hongkun Xiong, **Yuheng Shi**, Hengxing Liu, Xiaojie Guo</div>
+
+<div class="pub-links" markdown="span">[![citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FYuHengsss%2FYuHengsss.github.io%2Fgoogle-scholar-stats%2Fcite_YOwf2qJgpHMC.json&label=Citations&style=social&logo=googlescholar)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sn2PeEkAAAAJ&citation_for_view=sn2PeEkAAAAJ:YOwf2qJgpHMC)</div>
+
+<div class="pub-venue" markdown="span">European Conference on Computer Vision (ECCV), 2026</div>
+
+</div>
+
+<div class="pub-item" markdown="1">
+
 <div class="pub-title" markdown="span">[Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2509.22093)</div>
 
 <div class="pub-authors" markdown="span">Xiaohuan Pei, Yuxing Chen, **Yuheng Shi**, Siyu Xu, Yunke Wang, Chang Xu</div>
@@ -150,6 +162,18 @@ published: false
 
 </div>
 
+<div class="pub-item" markdown="1">
+
+<div class="pub-title" markdown="span">[Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation](https://arxiv.org/abs/2611.01112)</div>
+
+<div class="pub-authors" markdown="span">Chengcheng Wang, **Yuheng Shi**, Siyu Xu, Yutong Wang, Jinjing Zhao, Chenghao Xia, Jinqi Liao, Jiankun Peng, Ligong Bi, Yuechuan Ma, Jiaqi Liu, Wenbo Wang, Zijian Wang, Yuemin Wu, Minjing Dong, Xiu Su, Tao Huang, Jianyuan Guo, Chengbin Du, Yunke Wang, Chang Xu</div>
+
+<div class="pub-links" markdown="span">[\[Code\]](https://github.com/lose4578/Auriga) [![stars](https://img.shields.io/github/stars/lose4578/Auriga?style=social)](https://github.com/lose4578/Auriga) [\[Project Page\]](https://auriga.stelledge.com/) [![citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FYuHengsss%2FYuHengsss.github.io%2Fgoogle-scholar-stats%2Fcite_4TOpqqG69KYC.json&label=Citations&style=social&logo=googlescholar)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sn2PeEkAAAAJ&citation_for_view=sn2PeEkAAAAJ:4TOpqqG69KYC)</div>
+
+<div class="pub-venue" markdown="span">arXiv:2611.01112, 2026</div>
+
+</div>
+
 # 🎖 荣誉与奖项
 - *2025*，Faculty of Engineering Research Support Scholarship，悉尼大学。
 - *2023*，ICCV 2023 VCL Challenge: Robust Raw Object Detection 亚军。
@@ -157,12 +181,12 @@ published: false
 - *2018 – 2020*，中南大学二等奖学金。
 
 # 📖 教育经历
-- *2025.09 – 至今*，悉尼大学计算机科学博士。导师：徐畅 副教授。
+- *2025.09 – 至今*，悉尼大学计算机科学博士。导师：徐畅 教授。
 - *2021.09 – 2024.06*，天津大学计算机科学与技术硕士。导师：郭晓杰 教授。
 - *2017.09 – 2021.06*，中南大学智能科学与技术学士。
 
 # 💼 工作经历
-- *2024 – 2025*，香港城市大学研究助理。导师：董明靖 副教授、徐畅 副教授。
+- *2024 – 2025*，香港城市大学研究助理。导师：董明靖 副教授、徐畅 教授。
 - *2022 – 2023*，图森未来（TuSimple）算法实习生。导师：王乃岩、黄泽昊。
 
 # 🛎 学术服务
