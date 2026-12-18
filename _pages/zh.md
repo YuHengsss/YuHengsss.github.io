@@ -15,6 +15,7 @@ published: false
 
 
 # 🔥 最新动态
+- *2026.12*: &nbsp;🎉 "Vision-RL²" 被 **ICLR 2027** 接收。
 - *2026.11*: &nbsp;🎉 "Q-Zoom" 被 **T-PAMI** 接收。
 - *2026.09*: &nbsp;📄 新的预印本 "Region-Level Policy Optimization for Fine-grained MLLM Perception"（Vision-RL²）已发布于 [arXiv](https://arxiv.org/abs/2609.19745)，同时开源了[代码](https://github.com/YuHengsss/VisionRL2)、[模型权重](https://huggingface.co/collections/YuhengSSS/visionrl2)与[项目主页](https://yuhengsss.github.io/VisionRL2/)。
 - *2026.04*: &nbsp;📄 新的预印本 "Q-Zoom: Query-Aware Adaptive Perception for Efficient Multimodal Large Language Models" 已发布于 [arXiv](https://arxiv.org/abs/2604.06912)。
@@ -27,6 +28,18 @@ published: false
 # 📝 代表性论文
 
 <sup>†</sup> 表示同等贡献。
+
+<div class="pub-item" markdown="1">
+
+<div class="pub-title" markdown="span">[Region-Level Policy Optimization for Fine-grained MLLM Perception](https://arxiv.org/abs/2609.19745)</div>
+
+<div class="pub-authors" markdown="span">**Yuheng Shi**, Xiaohuan Pei, Minjing Dong, Chang Xu</div>
+
+<div class="pub-links" markdown="span">[\[Code\]](https://github.com/YuHengsss/VisionRL2) [![stars](https://img.shields.io/github/stars/YuHengsss/VisionRL2?style=social)](https://github.com/YuHengsss/VisionRL2) [\[Project Page\]](https://yuhengsss.github.io/VisionRL2/) [\[Weights & Data\]](https://huggingface.co/collections/YuhengSSS/visionrl2) [![citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FYuHengsss%2FYuHengsss.github.io%2Fgoogle-scholar-stats%2Fcite_KlAtU1dfN6UC.json&label=Citations&style=social&logo=googlescholar)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sn2PeEkAAAAJ&citation_for_view=sn2PeEkAAAAJ:KlAtU1dfN6UC)</div>
+
+<div class="pub-venue" markdown="span">International Conference on Learning Representations (ICLR), 2027</div>
+
+</div>
 
 <div class="pub-item" markdown="1">
 
@@ -137,18 +150,6 @@ published: false
 </div>
 
 # 📄 预印本
-
-<div class="pub-item" markdown="1">
-
-<div class="pub-title" markdown="span">[Region-Level Policy Optimization for Fine-grained MLLM Perception](https://arxiv.org/abs/2609.19745)</div>
-
-<div class="pub-authors" markdown="span">**Yuheng Shi**, Xiaohuan Pei, Minjing Dong, Chang Xu</div>
-
-<div class="pub-links" markdown="span">[\[Code\]](https://github.com/YuHengsss/VisionRL2) [![stars](https://img.shields.io/github/stars/YuHengsss/VisionRL2?style=social)](https://github.com/YuHengsss/VisionRL2) [\[Project Page\]](https://yuhengsss.github.io/VisionRL2/) [\[Weights & Data\]](https://huggingface.co/collections/YuhengSSS/visionrl2) [![citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FYuHengsss%2FYuHengsss.github.io%2Fgoogle-scholar-stats%2Fcite_KlAtU1dfN6UC.json&label=Citations&style=social&logo=googlescholar)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=sn2PeEkAAAAJ&citation_for_view=sn2PeEkAAAAJ:KlAtU1dfN6UC)</div>
-
-<div class="pub-venue" markdown="span">arXiv:2609.19745, 2026</div>
-
-</div>
 
 <div class="pub-item" markdown="1">
 
